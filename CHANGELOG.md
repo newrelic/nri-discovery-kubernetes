@@ -8,6 +8,9 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+### security
+- update golang.org/x/net to v0.64.0 (CVE-2026-97044, CVE-2026-97047)
+
 ## v1.15.7 - 2026-12-14
 
 ### ⛓️ Dependencies
